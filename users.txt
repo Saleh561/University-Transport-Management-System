@@ -1,0 +1,5 @@
+admin|1|admin|admin123|Transport Manager
+admin|2|Ali|123|Admin
+student|3|Ammar|12345|483|SE|0
+student|4|Ali|123|483|SE|0
+student|5|Subhan|987|518|SE|1
